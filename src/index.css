@@ -1,0 +1,81 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #e6f0fa;
+}
+
+.app {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+/* Componente Uno */
+.componente-uno {
+  width: 90%;
+  padding: 20px;
+  background: #7aaedb;
+  text-align: center;
+  border-radius: 8px;
+  margin: 10px 0;
+  color: #fff;
+  font-weight: bold;
+}
+
+/* Componente Dos */
+.componente-dos {
+  width: 90%;
+  background: #649ec7;
+  padding: 20px;
+  border-radius: 8px;
+  display: flex;
+  flex-direction: column; /* Esto mantiene el contenedor y el footer apilados */
+  align-items: center;
+  text-align: center;
+}
+
+/* Contenedor de los cuadros (¡Aquí está el cambio!) */
+.contenedor-tres {
+  display: flex;
+  flex-direction: row; /* CORREGIDO: Organiza los cuadros horizontalmente */
+  justify-content: center; /* Centra los cuadros en el contenedor */
+  gap: 20px; /* Agrega espacio entre los cuadros */
+}
+
+/* Componente Tres */
+.componente-tres {
+  background: #d9e8f5;
+  border-radius: 8px;
+  overflow: hidden;
+  width: 220px;
+  height: 350px;
+  display: flex;
+  flex-direction: column;
+  text-align: center;
+  font-weight: bold;
+}
+
+.componente-tres .cuerpo {
+  padding: 20px;
+  background: #c2d8f0;
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.componente-tres .titulo {
+  background: #fff;
+  padding: 10px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 1.2em;
+}
+
+/* Footer de Componente Dos */
+.footer-dos {
+  font-weight: bold;
+  color: #fff;
+  margin-top: 20px;
+}

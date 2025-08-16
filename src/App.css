@@ -1,0 +1,42 @@
+/* Contenedor principal */
+#root {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 2rem;
+  text-align: center;
+}
+
+/* Estilos generales para el logotipo */
+.logo {
+  height: 6em;
+  padding: 1.5em;
+  transition: filter 0.3s;
+  will-change: filter;
+}
+
+/* Efecto hover en logo normal */
+.logo:hover {
+  filter: drop-shadow(0 0 2em rgba(100, 108, 255, 0.67));
+}
+
+/* Efecto hover en logo de React */
+.logo.react:hover {
+  filter: drop-shadow(0 0 2em rgba(97, 218, 251, 0.67));
+}
+
+/* Animación de giro del logo */
+@keyframes spin-logo {
+  0% {
+    transform: rotate(0deg);
+  }
+  100% {
+    transform: rotate(360deg);
+  }
+}
+
+/* Solo aplicar animación si no hay preferencia de reducir movimiento */
+@media (prefers-reduced-motion: no-preference) {
+  a:nth-of-type(2) .logo {
+    animation: spin-logo 20s linear infinite;
+  }
+}
